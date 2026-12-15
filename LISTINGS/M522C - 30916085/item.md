@@ -29,8 +29,8 @@ Ward Beck has earned the nickname "The Canadian Neve"
 
 Please check my other listings for additional vintage Ward Beck gear.
 
-![M522C - Equalizer Module - 30916085 - 01.jpg](<M522C - Equalizer Module - 30916085 - 01.jpg>)
-![M522C - Equalizer Module - 30916085 - 02.jpg](<M522C - Equalizer Module - 30916085 - 02.jpg>)
-![M522C - Equalizer Module - 30916085 - 03.jpg](<M522C - Equalizer Module - 30916085 - 03.jpg>)
-![M522C - Equalizer Module - 30916085 - 04.jpg](<M522C - Equalizer Module - 30916085 - 04.jpg>)
-![M522C - Equalizer Module - 30916085 - 05.jpg](<M522C - Equalizer Module - 30916085 - 05.jpg>)
+![M522C - Equalizer Module - 30916085 - 01.jpg](<30916085 - 01.jpg>)
+![M522C - Equalizer Module - 30916085 - 02.jpg](<30916085 - 02.jpg>)
+![M522C - Equalizer Module - 30916085 - 03.jpg](<30916085 - 03.jpg>)
+![M522C - Equalizer Module - 30916085 - 04.jpg](<30916085 - 04.jpg>)
+![M522C - Equalizer Module - 30916085 - 05.jpg](<30916085 - 05.jpg>)

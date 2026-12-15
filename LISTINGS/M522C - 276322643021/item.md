@@ -8,4 +8,4 @@ _Professional Ward-Beck M522C Parametric Studio EQ eight stereo modules (read)_
 - Seen on: eBay
 - Link: https://www.ebay.com/itm/276322643021
 
-![M522C - Equalizer Module - 276322643021 - 01.jpg](<M522C - Equalizer Module - 276322643021 - 01.jpg>)
+![M522C - Equalizer Module - 276322643021 - 01.jpg](<276322643021 - 01.jpg>)
