@@ -16,6 +16,8 @@ Ward-Beck Systems M522C. Wiki page: [M522C on WBSps.ca](https://wardbecksystems.
 
 **For sale:** [3 listings](LISTINGS/README.md) seen on eBay, Reverb and Facebook Marketplace: pictures at full size, price, place and date.
 
+**Rumblings from the factory:** [2 answers](RUMBLINGS.md) from the Beck family: how it was made, bought and looked after.
+
 <!-- /module data -->
 
 ## Photos
